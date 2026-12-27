@@ -12,20 +12,20 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "@commitlint/types": "21.2.3",
+    "@commitlint/types": "21.3.0",
     "@mikavilpas/oxfmt-config": "3.0.3",
     "@mikavilpas/oxlint-config": "3.0.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "eslint-plugin-no-only-tests": "3.4.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
     "vitest": "5.1.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.24.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   }
